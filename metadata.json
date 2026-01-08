@@ -1,0 +1,7 @@
+{
+  "name": "Nexus ERP 专业版",
+  "description": "高性能企业资源规划面板，集成 AI 产品图编辑和深度思考业务分析助手。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
